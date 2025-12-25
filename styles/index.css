@@ -1,0 +1,52 @@
+* {
+  font-family: "Outfit";
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.background {
+  width: 100vw;
+  height: 100vh;
+  background-color: #D6E1F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.background .container {
+  width: 315px;
+  height: 475px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+.background .container .img {
+  width: 100%;
+  height: 275px;
+  background-color: red;
+  background-image: url("../images/image-qr-code.png");
+  background-position: center;
+  background-size: cover;
+  border-radius: 10px;
+}
+.background .container .text h1 {
+  font-weight: 700;
+  font-size: 23px;
+  color: hsl(218, 44%, 22%);
+  text-align: center;
+  padding-block: 1rem;
+}
+.background .container .text p {
+  font-weight: 400;
+  font-size: 15px;
+  color: hsl(216, 15%, 48%);
+  text-align: center;
+}
+
+.attribution {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}/*# sourceMappingURL=index.css.map */
